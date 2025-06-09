@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baťa & Jeho Historie</title>
+  <link rel="stylesheet" href="styl.css" />
+  <link href='https://fonts.googleapis.com/css?family=League Gothic' rel='stylesheet'>
+  
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+</head>
+<body>
+    
+  <div class="hamburger" onclick="toggleMenu()"><img src="images/output-onlinepngtools.png" height="110px" width="110px"></div>
+   <nav id="menu">
+    <a href="#uvod">ÚVOD</a>
+    <a href="prohlidky.html">PROHLÍDKY</a>
+    <a href="info.html">INFO</a>
+    <a href="kde.html">KDE NÁS NAJDETE</a>
+   </nav>
+  
+  <header class="navbar">
+    <div class="nav-left">
+    <a href="#uvod">ÚVOD |</a>
+    <a href="prohlidky.html">PROHLÍDKY</a>
+    </div>
+    <div class="nav-center">
+    <img src="images/logo 3.png" alt="Baťa logo" class="logo" height="200" width="180">
+    </div>
+    <div class="nav-right">
+    <a href="info.html">INFO |</a>
+    <a href="kde.html">KDE NÁS NAJDETE</a>
+    </div>
+  </header>
+
+  <model-viewer 
+  src="base_basic_pbr.glb"
+  alt="3D model boty"
+  auto-rotate
+  camera-controls
+  shadow-intensity="1"
+  style="width: 400px; height: 300px; margin: 0 auto; display: block;"
+>
+</model-viewer>
+
+
+  <section class="main" id="home">
+  <img src="images/Main.jpg" alt="Letadlo Baťa" class="background-img" />
+  <div class="hero-overlay">
+  <div class="arrow-group">
+  <img src="images/Eo_circle_red_arrow-down.svg.png" height="150px" width= "150px" alt="šipka dolů" class="sipka" onclick="scrollToSection()" />
+  <h1 onclick="scrollToSection()" class="clickable-heading">
+          BAŤA & JEHO HISTORIE
+  </h1>
+  <img src="images/Eo_circle_red_arrow-down.svg.png" height="150px" width= "150px" alt="šipka dolů" class="sipka" onclick="scrollToSection()" />
+  </div>
+  </div>
+  </section>
+
+  <section id="uvod" class="content">
+    <h2>ÚVOD</h2>
+    <h3>ŠKOLA PRÁCE - ZAJÍMAVOSTI</h3>
+
+    <div class="image-gallery">
+      <div class="image-card" onclick="toggleText(this)">
+        <img src="images/skola.jpg" alt="Obrázek 1" id="myImage"/>
+        <div class="image-paragraph">
+          <p>
+            Baťova Škola práce vznikla ve Zlíně někdy ve 20. letech – konkrétně v roce 1925 – a stál za tím samozřejmě Tomáš Baťa. Ale nebyla to klasická škola, spíš něco mezi učením, fabrikou a životní školou. Studenti tu nejen seděli v lavicích, ale taky opravdu pracovali – třeba v dílnách nebo kancelářích – a tím si rovnou zkoušeli, co se učí.
+
+            Všechno mělo jasná pravidla, ale zároveň to dávalo smysl. Nikdo nikoho zbytečně nehlídal – spíš se očekávalo, že člověk ví, co má dělat. Vedli je k tomu, aby se na sebe mohli spolehnout. Důraz byl taky na charakter, chování a fyzičku – sport byl běžnou součástí dne.
+
+            Budovy byly na svou dobu fakt moderní. Čisto, účelné uspořádání, žádné zbytečnosti. Celkově to působilo jako místo, kde se opravdu něco děje. A i když tehdy nebyly počítače, systém fungoval – a lidi, co odtud vyšli, se uplatnili nejen u Bati, ale i ve světě.
+          </p>
+        </div>
+      </div>
+
+      <div class="image-card" onclick="toggleText(this)">
+        <img src="images/skola3.jpg" height="455px" width="500px" alt="Obrázek 2" />
+        <div class="image-paragraph">
+          <p>
+            Škola práce, kterou Baťa rozjel ve Zlíně, nebyla jen o učení z knížek. Cílem bylo, aby si mladí vyzkoušeli věci přímo v praxi. Takže se studovalo, ale taky pracovalo – a to ruku v ruce. Tohle spojení teorie a reality bylo v té době hodně neobvyklé.
+
+            Lidi tam vedli přísně, ale férově. Každý věděl, co se od něj čeká. Nebylo to o známkách, ale o osobním růstu – člověk se naučil postavit sám za sebe. Kromě technických věcí tam řešili i morálku, chování a sport. Dalo by se říct, že to byl komplexní trénink do života.
+
+            Spousta absolventů z té školy se později uplatnila ve firmě i v zahraničí. A zpětně se ukazuje, že tenhle přístup byl možná až překvapivě nadčasový.
+          </p>
+        </div>
+      </div>
+
+      <div class="image-card" onclick="toggleText(this)">
+        <img src="images/skola2.jpg" height="455px" width="500px" alt="Obrázek 3" />
+        <div class="image-paragraph">
+          <p>
+            Když se dnes mluví o Baťově Škole práce, často se říká, že předběhla dobu. A něco na tom bude. Nešlo totiž jen o výuku. Mladí tam reálně pracovali, učili se, jak funguje firma, a přitom si budovali i vlastní zodpovědnost a tah na branku.
+
+            Škola nebyla pro každého – kdo se flákal, dlouho tam nevydržel. Ale kdo chtěl, ten dostal neuvěřitelnou šanci. Kombinace disciplíny, podpory a důrazu na charakter z toho místa dělala něco víc než jen školu.
+
+            I dnes, po tolika letech, spousta lidí tuhle školu obdivuje. A není divu – její principy by klidně mohly fungovat i dnes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Baťa. Všechna práva vyhrazena.</p>
+    <img src="images/ig.png" height="50px" width="50px">
+    <img src="images/fb.png" height="50px" width="50px">
+  </footer>
+
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
